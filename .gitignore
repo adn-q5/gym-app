@@ -1,0 +1,8 @@
+# Build Maven
+target/
+
+# NetBeans (réglages locaux)
+nbproject/private/
+
+# macOS
+.DS_Store
